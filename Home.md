@@ -1,1 +1,1 @@
-Welcome to the React-TMDb wiki!
+For now the wiki is mostly empty, but you can view each page of the application. So basically you can view the whole application before installing it.
